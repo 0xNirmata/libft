@@ -166,5 +166,19 @@ int	main(int ac, char **av)
 	}
 	i = 0;
 
+	/* strlcat */
+	printf("-------- strlcat --------\n[string | strlcat | yours]\n");
+	while (i < ac)
+	{
+		strlcat(result, av[i], 5);
+		ft_strlcat(ft_result, av[i], 5);
+		if (!strncmp(result, ft_result, 5))
+			printf("G\n");
+		else
+			printf("[%c | %s | %s]\n", 'c', result, ft_result);
+		i++;
+	}
+	i = 0;
+
 	return (0);
 }
