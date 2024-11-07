@@ -180,5 +180,33 @@ int	main(int ac, char **av)
 	}
 	i = 0;
 
+	/* toupper */
+	printf("-------- toupper --------\n[string | toupper | yours]\n");
+	while (i < ac)
+	{
+		toupper(av[i][1]);
+		ft_toupper(av[i][1]);
+		if (!strncmp(result, ft_result, 5))
+			printf("G\n");
+		else
+			printf("[%c | %s | %s]\n", 'c', result, ft_result);
+		i++;
+	}
+	i = 0;
+
+	/* tolower */
+	printf("-------- tolower --------\n[string | tolower | yours]\n");
+	while (i < ac)
+	{
+		tolower(av[i][1]);
+		ft_tolower(av[i][1]);
+		if (!strncmp(result, ft_result, 5))
+			printf("G\n");
+		else
+			printf("[%c | %s | %s]\n", 'c', result, ft_result);
+		i++;
+	}
+	i = 0;
+
 	return (0);
 }
