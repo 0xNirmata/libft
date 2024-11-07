@@ -10,6 +10,8 @@ int	main(int ac, char **av)
 	int isresult;
 	char result[250];
 	char ft_result[250];
+	char *ft_ptr_result;
+	char *ptr_result;
 	
 	
 	/* isalpha */
@@ -204,6 +206,25 @@ int	main(int ac, char **av)
 			printf("G\n");
 		else
 			printf("[%c | %s | %s]\n", 'c', result, ft_result);
+		i++;
+	}
+	i = 0;
+
+	/* strchr */
+	printf("-------- strchr --------\n[string | strchr | yours]\n");
+	while (i < ac)
+	{
+		ptr_result = strchr(av[i], 's');
+		ft_ptr_result = ft_strchr(av[i], 's');
+		if (ptr_result && ft_ptr_result)
+		{
+			if (!strcmp(ptr_result, ft_ptr_result))
+				printf("G\n");
+			else
+				printf("[%c | %s | %s]\n", 'c', ptr_result, ft_ptr_result);
+		}
+		else
+			printf("NULL result\n");
 		i++;
 	}
 	i = 0;
