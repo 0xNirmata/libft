@@ -14,6 +14,7 @@ int		ft_isprint(int c);
 /* Character transformations */
 int		ft_toupper(int c);
 int		ft_tolower(int c);
+int		ft_atoi(const char *nptr);
 
 /* Memory operations */
 void	*ft_bzero(void *s, size_t n);

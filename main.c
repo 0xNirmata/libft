@@ -314,5 +314,19 @@ int	main(int ac, char **av)
 	}
 	i = 0;
 
+	/* atoi */
+	printf("-------- atoi --------\n[string | atoi | yours]\n");
+	while (i < ac)
+	{
+		isresult = atoi(av[i]);
+		ft_isresult = ft_atoi(av[i]);
+		if (isresult == ft_isresult)
+			printf("G\n");
+		else
+			printf("[%s | %d | %d]\n", av[i], isresult, ft_isresult);
+		i++;
+	}
+	i = 0;
+
 	return (0);
 }
