@@ -280,5 +280,19 @@ int	main(int ac, char **av)
 	}
 	i = 0;
 
+	/* memcmp */
+	printf("-------- memcmp --------\n[string1 | to_compare_to | memcmp | yours]\n");
+	while (i < ac)
+	{
+		isresult = memcmp(av[i], "tester", 6);
+		ft_isresult = ft_memcmp(av[i], "tester", 6);
+		if (isresult == ft_isresult)
+			printf("G\n");
+		else
+			printf("[%c | %d | %d]\n", av[i], "tester", isresult, ft_isresult);
+		i++;
+	}
+	i = 0;
+
 	return (0);
 }
