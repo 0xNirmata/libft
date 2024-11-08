@@ -9,7 +9,7 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 	len_h = ft_strlen(haystack);
 	if (!len_n)
 		return ((char *)haystack);
-	if (len_h < len)
+	if (len > len_h)
 		len = len_h;
 	while (len >= len_n)
 	{
