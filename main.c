@@ -247,5 +247,38 @@ int	main(int ac, char **av)
 	}
 	i = 0;
 
+	/* strncmp */
+	printf("-------- strncmp --------\n[string1 | to_compare_to | strncmp | yours]\n");
+	while (i < ac)
+	{
+		isresult = strncmp(av[i], "tester", 6);
+		ft_isresult = ft_strncmp(av[i], "tester", 6);
+		if (isresult == ft_isresult)
+			printf("G\n");
+		else
+			printf("[%c | %d | %d]\n", av[i], "tester", isresult, ft_isresult);
+		i++;
+	}
+	i = 0;
+
+	/* memchr */
+	printf("-------- memchr --------\n[string | char_to_find | memchr | yours]\n");
+	while (i < ac)
+	{
+		ptr_result = memchr(av[i], 's', ft_strlen(av[i]));
+		ft_ptr_result = ft_memchr(av[i], 's', ft_strlen(av[i]));
+		if (ptr_result && ft_ptr_result)
+		{
+			if (!strcmp(ptr_result, ft_ptr_result))
+				printf("G\n");
+			else
+				printf("[%s | %c | %s | %s]\n", av[i], 's', ptr_result, ft_ptr_result);
+		}
+		else
+			printf("NULL result\n");
+		i++;
+	}
+	i = 0;
+
 	return (0);
 }
