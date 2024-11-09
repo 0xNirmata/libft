@@ -2,11 +2,12 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	int	i;
+	size_t	slen;
 
-	i = (int)ft_strlen(s) + 1;
-	while (i--)
-		if (*(s + i) == (char)c)
-			return ((char *)s + i);
+	slen = ft_strlen(s);
+	while (*(s + slen) != (char)c && slen > 0)
+		slen--;
+	if (*(s + slen) == (char)c)
+		return ((char *)(s + slen));
 	return (NULL);
 }

@@ -1,19 +1,15 @@
 #include "libft.h"
 
-size_t	ft_strlcpy(char *dst, const char *src, size_t dsize)
+size_t	ft_strlcpy(char *dst, const char *src, size_t csize)
 {
-	size_t	i;
-	size_t	src_len;
+	size_t	slen;
 
-	i = 0;
-	src_len = ft_strlen(src);
-	if (dsize == 0)
-		return (src_len);
-	while (i < dsize - 1 && src[i])
-	{
-		dst[i] = src[i];
-		i++;
-	}
-	dst[i] = '\0';
-	return (src_len);
+	slen = ft_strlen(src);
+	if (csize == 0)
+		return (slen);
+	if (csize > slen)
+		csize = slen + 1;
+	ft_memcpy(dst, src, csize - 1);
+	dst[csize - 1] = '\0';
+	return (slen);
 }
