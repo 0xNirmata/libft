@@ -2,20 +2,12 @@
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
-	size_t				i;
-	const unsigned char	*s1p;
-	const unsigned char	*s2p;
-
-	i = 0;
-	s1p = s1;
-	s2p = s2;
-	if (n == 0)
-		return (0);
 	while (n--)
 	{
-		if (*(s1p + i) != *(s2p + i))
-			return (*(s1p + i) - *(s2p + i));
-		i++;
+		if (*(unsigned char *)s1 != *(unsigned char *)s2)
+			return (*(unsigned char *)s1 - *(unsigned char *)s2);
+		s1++;
+		s2++;
 	}
 	return (0);
 }

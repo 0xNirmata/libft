@@ -2,11 +2,11 @@
 
 void	*ft_calloc(size_t elnum, size_t elsize)
 {
-	void	*dst;
+	void	*ptr;
 
-	dst = malloc(elnum * elsize);
-	if (!dst)
-		return (NULL);
-	ft_bzero(dst, elnum * elsize);
-	return (dst);
+	ptr = malloc(elnum * elsize);
+	if (!ptr)
+		return (ptr);
+	ft_bzero(ptr, elnum * elsize);
+	return (ptr);
 }

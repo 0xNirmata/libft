@@ -15,7 +15,7 @@ int	ft_atoi(const char *nptr)
 			sign = -sign;
 		nptr++;
 	}
-	while (ft_isdigit(*nptr))
+	while (*nptr >= '0' && *nptr <= '9')
 	{
 		result = result * 10 + (*nptr - 48);
 		nptr++;
