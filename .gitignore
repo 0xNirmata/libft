@@ -3,3 +3,6 @@ main.c
 a.out
 *.o
 *.a
+
+# tracked test binary
+/main
